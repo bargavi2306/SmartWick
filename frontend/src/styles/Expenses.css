@@ -1,0 +1,235 @@
+.expenses-container {
+  min-height: 100vh;
+  background: #f8f4ee;
+  padding: 30px;
+}
+
+.expenses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.expenses-header h1 {
+  color: #4b3b30;
+  margin-bottom: 4px;
+}
+
+.expense-subtitle {
+  color: #8b6f5a;
+  font-size: 14px;
+}
+
+/* Add Expense Button */
+
+.add-btn {
+  background: #8b6f5a;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: auto;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.add-btn:hover {
+  background: #755b48;
+}
+
+/* Form */
+
+.expense-form {
+  background: #fffdf9;
+  border: 1px solid #e4d8cc;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 25px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Inputs */
+
+.expense-form input,
+.expense-form select {
+  padding: 12px;
+  border: 1px solid #8b6f5a;
+  border-radius: 10px;
+  outline: none;
+
+  background: #8b6f5a;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.expense-form input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.expense-form select option {
+  background: #8b6f5a;
+  color: white;
+}
+
+.expense-form input:focus,
+.expense-form select:focus {
+  border-color: #755b48;
+  box-shadow: 0 0 0 3px rgba(139, 111, 90, 0.2);
+}
+
+/* Multiple Items */
+
+.item-row {
+  grid-column: span 2;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 15px;
+}
+
+/* Add Item Button */
+
+.add-item-btn {
+  grid-column: span 2;
+
+  background: #b7a08a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-weight: 500;
+}
+
+.add-item-btn:hover {
+  background: #a38c76;
+}
+
+/* Remove Item Button */
+
+.remove-item-btn {
+  background: #c97b63;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+
+  width: auto;
+}
+
+.remove-item-btn:hover {
+  background: #b86750;
+}
+
+/* Save Button */
+
+.save-btn {
+  grid-column: span 2;
+
+  background: #8b6f5a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.save-btn:hover {
+  background: #755b48;
+}
+
+/* Table Card */
+
+.expense-table-card {
+  background: #fffdf9;
+  border: 1px solid #e4d8cc;
+  border-radius: 16px;
+  padding: 20px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #f5eee6;
+  color: #8b6f5a;
+  text-align: left;
+  padding: 14px;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #e4d8cc;
+  color: #4b3b30;
+}
+
+.empty-row {
+  text-align: center;
+  color: #8b6f5a;
+  padding: 25px;
+}
+
+/* Delete Button */
+
+.delete-btn {
+  background: #c97b63;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  width: auto;
+}
+
+.delete-btn:hover {
+  background: #b86750;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .expenses-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .expense-form {
+    grid-template-columns: 1fr;
+  }
+
+  .item-row {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+
+  .save-btn,
+  .add-item-btn {
+    grid-column: span 1;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
